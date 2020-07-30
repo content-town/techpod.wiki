@@ -34,3 +34,4 @@
 
 * ["Homelab" subreddit](https://reddit.com/r/homelab)
 * ["VFIO" subreddit](https://reddit.com/r/VFIO) - Pass through PCI(e) devices to your VM - use your 2080 in a Windows VM!
+* [Explaining Computers](https://www.youtube.com/explainingcomputers) - YouTube channel with a lot of single-board computer reviews, and videos explaining how to use them.
