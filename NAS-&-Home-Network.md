@@ -13,6 +13,12 @@
 * [Running a Gopher server](https://prgmr.com/blog/gopher/2018/11/09/setting-up-gopherserver.html) - (in 2018)
 * [NextCloud](https://nextcloud.com/) - Self-hosted "cloud" software to chat, email and share files (like Google Drive/OneDrive)
 
+## Router OSes
+
+* [pfsense](https://www.pfsense.org/)
+* [opnsense](https://opnsense.org/)
+* [MikroTik RouterOS](https://mikrotik.com/download) - the "x86" variant installs on bare hardware, use "Cloud Hosted Router" if the router is a VM. It supports all major VM platforms (kvm, hyper-v, vmware)
+
 # Hardware
 
 ## NAS
