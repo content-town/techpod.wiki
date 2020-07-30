@@ -10,3 +10,4 @@
 # Windows
 
 - [ScreenToGif](https://www.screentogif.com) —
+- [The Journal](http://www.davidrm.com/) - Journalling/diary application (works well with Wine for cross-platform support too)
