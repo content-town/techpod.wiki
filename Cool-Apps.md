@@ -48,6 +48,6 @@
   - Window Manager
 
 # Just Cool Apps
-- Seek by iNaturalist ([Apple](https://apps.apple.com/nl/app/seek-by-inaturalist/id1353224144), [Android](https://play.google.com/store/apps/details?id=org.inaturalist.seek))
+- Seek by iNaturalist [[iOS](https://apps.apple.com/nl/app/seek-by-inaturalist/id1353224144)/[Android](https://play.google.com/store/apps/details?id=org.inaturalist.seek)]
   - Identify plants and animals around you; "Pokemon Go for real nature"
 
