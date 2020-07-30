@@ -9,5 +9,5 @@
 
 # Windows
 
-- [ScreenToGif](https://www.screentogif.com) —
+- [ScreenToGif](https://www.screentogif.com) — A screen recorder
 - [The Journal](http://www.davidrm.com/) - Journalling/diary application (works well with Wine for cross-platform support too)
