@@ -17,7 +17,7 @@
 
 * [pfsense](https://www.pfsense.org/)
 * [opnsense](https://opnsense.org/)
-* [MikroTik RouterOS](https://mikrotik.com/download) - the "x86" variant installs on bare hardware, use "Cloud Hosted Router" if the router is a VM. It supports all major VM platforms (kvm, hyper-v, vmware)
+* [MikroTik RouterOS](https://mikrotik.com/download) - the "x86" variant installs on bare hardware, use "Cloud Hosted Router" if the router is a VM. It supports all major VM platforms (kvm, hyper-v, vmware); needs a license key for full speed/to remove time limit
 
 # Hardware
 
