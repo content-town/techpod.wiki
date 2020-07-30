@@ -1,3 +1,6 @@
+# Mobile
+- Seek by iNaturalist ([Apple](https://apps.apple.com/nl/app/seek-by-inaturalist/id1353224144), [Android](https://play.google.com/store/apps/details?id=org.inaturalist.seek)) - Identify plants and animals around you; "Pokemon Go for real nature"
+
 # Cross platform
 - [Notion](https://www.notion.so/) — Personal/Team Wiki
 
@@ -11,4 +14,3 @@
 
 - [ScreenToGif](https://www.screentogif.com) — A screen recorder
 - [The Journal](http://www.davidrm.com/) - Journalling/diary application (works well with Wine for cross-platform support too)
-- [Everything](https://www.voidtools.com/) - Locate files and folders by name instantly
