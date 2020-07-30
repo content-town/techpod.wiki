@@ -6,12 +6,16 @@
 * [Proxmox](https://proxmox.com/en/) - Virtualization host software, based on Debian; runs virtual machines using KVM and containers using LXC; supports ZFS
 * [UnRAID](https://unraid.net/) - NAS software + virtualization host + application server (Docker containers)
 * [Open Media Vault](https://www.openmediavault.org/) - NAS software; Debian based. Supports running Docker containers with a plugin.
-* Pi
 
 ## Server Software
 
-* [Pi-hole](https://pi-hole.net/) - DNS based ad blocker
+* [Pi-hole](https://pi-hole.net/) - DNS-based ad blocker
 
 # Hardware
 
 * [Western Digital hard disk guide](https://blog.westerndigital.com/wd-red-nas-drives/) - Red Plus or Red Pro don't use shingled magnetic recording (SMR)
+
+# Other useful links
+
+* ["Homelab" subreddit](https://reddit.com/r/homelab)
+* ["VFIO" subreddit](https://reddit.com/r/VFIO) - Pass through PCI(e) devices to your VM - use your 2080 in a Windows VM!
