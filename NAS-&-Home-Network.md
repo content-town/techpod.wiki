@@ -1,6 +1,6 @@
 # Software
 
-## Server OS
+## Server OSes
 
 * [FreeNAS](https://www.freenas.org/) - NAS software; FreeBSD based; based on ZFS
 * [Proxmox](https://proxmox.com/en/) - Virtualization host software, based on Debian; runs virtual machines using KVM and containers using LXC; supports ZFS
@@ -13,6 +13,13 @@
 * [Running a Gopher server](https://prgmr.com/blog/gopher/2018/11/09/setting-up-gopherserver.html) - (in 2018)
 
 # Hardware
+
+## NAS
+
+* [Synology](https://www.synology.com/) - NAS manufacturer
+* [QNAP](https://www.qnap.com/) - NAS manufacturer
+
+## Hard disks
 
 * [Western Digital hard disk guide](https://blog.westerndigital.com/wd-red-nas-drives/) - Red Plus or Red Pro don't use shingled magnetic recording (SMR)
 
