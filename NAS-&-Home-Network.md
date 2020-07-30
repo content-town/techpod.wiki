@@ -10,6 +10,7 @@
 ## Server Software
 
 * [Pi-hole](https://pi-hole.net/) - DNS-based ad blocker
+* [Running a Gopher server](https://prgmr.com/blog/gopher/2018/11/09/setting-up-gopherserver.html) - (in 2018)
 
 # Hardware
 
