@@ -21,8 +21,8 @@
 - [ScreenToGif](https://www.screentogif.com) — A screen recorder
 - [The Journal](http://www.davidrm.com/) - Journalling/diary application (works well with Wine for cross-platform support too)
 - [Everything](https://www.voidtools.com/) - Locate files and folders by name instantly
-- [Mouse Without Borders](https://www.microsoft.com/en-us/download/details.aspx?id=35460)
+- [Mouse Without Borders](http://aka.ms/mm) - control up to 4 computers from a single mouse and keyboard (without a hardware KVM switch)
 - [GitBook](https://www.gitbook.com/)
-- [VoiceMeeter](https://www.vb-audio.com/Voicemeeter/)
-- [SoundVolumeView](https://www.nirsoft.net/utils/sound_volume_view.html)
-- [Cronical](https://github.com/mgefvert/Cronical)
+- [VoiceMeeter](https://www.vb-audio.com/Voicemeeter/) - Virtual audio cables, mixer panels, etc.
+- [SoundVolumeView](https://www.nirsoft.net/utils/sound_volume_view.html) - Fine-grained audio control and insight. 
+- [Cronical](https://github.com/mgefvert/Cronical) - .NET based "cron" for Windows
