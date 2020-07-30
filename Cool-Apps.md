@@ -47,6 +47,11 @@
 - [Magnet](https://apps.apple.com/us/app/magnet/id441258766) [macOS]
   - Window Manager
 
+## All of the above
+- [Power Toys](https://github.com/microsoft/PowerToys)
+  - The new Windows 10 ones of course 😃
+
+
 # Just Cool Apps
 - Seek by iNaturalist [[iOS](https://apps.apple.com/nl/app/seek-by-inaturalist/id1353224144)/[Android](https://play.google.com/store/apps/details?id=org.inaturalist.seek)]
   - Identify plants and animals around you; "Pokemon Go for real nature"
