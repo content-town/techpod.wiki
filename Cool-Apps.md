@@ -21,6 +21,10 @@
 ## Encryption
 - [VeraCrypt](https://www.veracrypt.fr/code/VeraCrypt/) [Cross platform]
 
+## Lights
+
+- [OpenRGB](https://gitlab.com/CalcProgrammer1/OpenRGB) *~turn off~Control the colors of your gaming PC lights from Linux*
+
 ## KVM/Multisystem Control
 - [Mouse Without Borders](http://aka.ms/mm) [Windows]  
 *control up to 4 computers from a single mouse and keyboard (without a hardware KVM switch)*
