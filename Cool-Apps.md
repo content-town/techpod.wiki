@@ -6,6 +6,10 @@
 - [GitBook](https://www.gitbook.com/) [Cross platform/Web]
 - [Marked 2](https://marked2app.com/) [macOS]  
 *Markdown Viewer*
+- [Typora](https://typora.io/) [macOS]
+*Markdown editor*
+- [CotEditor](https://coteditor.com/) [macOS]
+*TextEdit alternative*
 
 # System Tools
 
@@ -34,6 +38,8 @@
 ## Statusbar/Tray
 - [Next Meeting](https://apps.apple.com/us/app/next-meeting/id1017470484) [macOS]
 *Calendar statusbar app.*
+- [BitBar](https://getbitbar.com) [macOS]
+*Scripts/plugins that output to the menubar*
 
 ## Scripting/Automation
 - [Shortcuts](https://apps.apple.com/us/app/shortcuts/id915249334) [iOS]
@@ -56,6 +62,8 @@
 ## All of the above
 - [Power Toys](https://github.com/microsoft/PowerToys)  
 *The new Windows 10 ones of course* 😃
+- [Alfred](https://www.alfredapp.com) [macOS]
+*Launch, search, and automate*
   
 ## File Management
 - [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) [Windows]  
@@ -64,4 +72,3 @@
 # Just Cool Apps
 - Seek by iNaturalist [[iOS](https://apps.apple.com/nl/app/seek-by-inaturalist/id1353224144)/[Android](https://play.google.com/store/apps/details?id=org.inaturalist.seek)]  
 *Identify plants and animals around you; "Pokemon Go for real nature"*
-
