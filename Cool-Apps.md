@@ -42,6 +42,8 @@
 ## Search
 - [Everything](https://www.voidtools.com/) [Windows]
   - Locate files and folders by name instantly
+- [fzf](https://github.com/junegunn/fzf) [linux]
+  - Powerful search engine that can be integrated into your workflow in useful ways. The vim and bash integrations are particularly useful.
 
 ## Window/Desktop Management
 - [Magnet](https://apps.apple.com/us/app/magnet/id441258766) [macOS]
