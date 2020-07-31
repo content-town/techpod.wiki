@@ -1,11 +1,12 @@
 # Notes/Wiki/Markdown
-- [Notion](https://www.notion.so/) [Cross platform]
-  - Personal/Team wiki
-- [The Journal](http://www.davidrm.com/) [Windows]
-  - Journalling/diary application (works well with Wine for cross-platform support too)
+- [Notion](https://www.notion.so/) [Cross platform]  
+*Personal/Team wiki*
+- [The Journal](http://www.davidrm.com/) [Windows]  
+*Journalling/diary application (works well with Wine for cross-platform support too)*
+
 - [GitBook](https://www.gitbook.com/) [Cross platform/Web]
-- [Marked 2](https://marked2app.com/) [macOS]
-  - Markdown Viewer
+- [Marked 2](https://marked2app.com/) [macOS]  
+*Markdown Viewer*
 
 # System Tools
 
@@ -13,51 +14,52 @@
 - [Malwarebytes](https://www.malwarebytes.com/) [Cross platform]
 
 ## Audio/Sound
-- [VoiceMeeter](https://www.vb-audio.com/Voicemeeter/) [Windows]
-  - Virtual audio cables, mixer panels, etc.
-- [SoundVolumeView](https://www.nirsoft.net/utils/sound_volume_view.html) [Windows]
-  - Fine-grained audio control and insight. 
+- [VoiceMeeter](https://www.vb-audio.com/Voicemeeter/) [Windows]  
+*Virtual audio cables, mixer panels, etc.*
+- [SoundVolumeView](https://www.nirsoft.net/utils/sound_volume_view.html) [Windows]  
+*Fine-grained audio control and insight.* 
 
 ## Encryption
 - [VeraCrypt](https://www.veracrypt.fr/code/VeraCrypt/) [Cross platform]
 
 ## KVM/Multisystem Control
-- [Mouse Without Borders](http://aka.ms/mm) [Windows]
-  - control up to 4 computers from a single mouse and keyboard (without a hardware KVM switch)
+- [Mouse Without Borders](http://aka.ms/mm) [Windows]  
+*control up to 4 computers from a single mouse and keyboard (without a hardware KVM switch)*
+
 - [Share Mouse](https://www.sharemouse.com/) [Windows/macOS]
 - [Synergy](https://symless.com/synergy) [Windows/macOS/Linux]
 
 ## Statusbar/Tray
 - [Next Meeting](https://apps.apple.com/us/app/next-meeting/id1017470484) [macOS]
-  - Calendar statusbar app.
+*Calendar statusbar app.*
 
 ## Scripting/Automation
 - [Shortcuts](https://apps.apple.com/us/app/shortcuts/id915249334) [iOS]
-- [Cronical](https://github.com/mgefvert/Cronical) [Windows]
-  - .NET based "cron" for Windows
+- [Cronical](https://github.com/mgefvert/Cronical) [Windows]  
+*.NET based "cron" for Windows*
 
 ## Screenshot/Recording
 - [ScreenToGif](https://www.screentogif.com) [Windows]
 
 ## Search
-- [Everything](https://www.voidtools.com/) [Windows]
-  - Locate files and folders by name instantly
-- [fzf](https://github.com/junegunn/fzf) [linux]
-  - Powerful search engine that can be integrated into your workflow in useful ways. The vim and bash integrations are particularly useful.
+- [Everything](https://www.voidtools.com/) [Windows]  
+*Locate files and folders by name instantly*
+- [fzf](https://github.com/junegunn/fzf) [linux]  
+*Powerful search engine that can be integrated into your workflow in useful ways. The vim and bash integrations are particularly useful*
 
 ## Window/Desktop Management
-- [Magnet](https://apps.apple.com/us/app/magnet/id441258766) [macOS]
-  - Window Manager
+- [Magnet](https://apps.apple.com/us/app/magnet/id441258766) [macOS]  
+*Window Manager*
 
 ## All of the above
-- [Power Toys](https://github.com/microsoft/PowerToys)
-  - The new Windows 10 ones of course 😃
+- [Power Toys](https://github.com/microsoft/PowerToys)  
+*The new Windows 10 ones of course* 😃
   
 ## File Management
-- [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) [Windows]
-  - Shell extension that lets you easily create symbolic links and junction points on NTFS by dragging and dropping.
+- [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) [Windows]  
+*Shell extension that lets you easily create symbolic links and junction points on NTFS by dragging and dropping.*
 
 # Just Cool Apps
-- Seek by iNaturalist [[iOS](https://apps.apple.com/nl/app/seek-by-inaturalist/id1353224144)/[Android](https://play.google.com/store/apps/details?id=org.inaturalist.seek)]
-  - Identify plants and animals around you; "Pokemon Go for real nature"
+- Seek by iNaturalist [[iOS](https://apps.apple.com/nl/app/seek-by-inaturalist/id1353224144)/[Android](https://play.google.com/store/apps/details?id=org.inaturalist.seek)]  
+*Identify plants and animals around you; "Pokemon Go for real nature"*
 
