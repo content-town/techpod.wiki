@@ -3,7 +3,6 @@
 *Personal/Team wiki*
 - [The Journal](http://www.davidrm.com/) [Windows]  
 *Journalling/diary application (works well with Wine for cross-platform support too)*
-
 - [GitBook](https://www.gitbook.com/) [Cross platform/Web]
 - [Marked 2](https://marked2app.com/) [macOS]  
 *Markdown Viewer*
@@ -25,7 +24,6 @@
 ## KVM/Multisystem Control
 - [Mouse Without Borders](http://aka.ms/mm) [Windows]  
 *control up to 4 computers from a single mouse and keyboard (without a hardware KVM switch)*
-
 - [Share Mouse](https://www.sharemouse.com/) [Windows/macOS]
 - [Synergy](https://symless.com/synergy) [Windows/macOS/Linux]
 
