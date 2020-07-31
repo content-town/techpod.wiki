@@ -52,7 +52,10 @@
 ## All of the above
 - [Power Toys](https://github.com/microsoft/PowerToys)
   - The new Windows 10 ones of course 😃
-
+  
+## File Management
+- [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) [Windows]
+  - Shell extension that lets you easily create symbolic links and junction points on NTFS by dragging and dropping.
 
 # Just Cool Apps
 - Seek by iNaturalist [[iOS](https://apps.apple.com/nl/app/seek-by-inaturalist/id1353224144)/[Android](https://play.google.com/store/apps/details?id=org.inaturalist.seek)]
