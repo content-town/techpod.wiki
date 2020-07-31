@@ -17,6 +17,8 @@
 
 * [pfsense](https://www.pfsense.org/)
 * [opnsense](https://opnsense.org/)
+* [VyOS](https://www.vyos.io/) - Open source, but you need to build your own installation image(s) if you do not subscribe
+* [OpenWRT](https://openwrt.org/) - Can also run on "normal" PCs
 * [MikroTik RouterOS](https://mikrotik.com/download) - the "x86" variant installs on bare hardware, use "Cloud Hosted Router" if the router is a VM. It supports all major VM platforms (kvm, hyper-v, vmware); needs a license key for full speed/to remove time limit
 
 # Hardware
@@ -29,6 +31,12 @@
 ## Hard disks
 
 * [Western Digital hard disk guide](https://blog.westerndigital.com/wd-red-nas-drives/) - Red Plus or Red Pro don't use shingled magnetic recording (SMR)
+
+## Routers
+
+* [Ubiquiti EdgeRouter](https://www.ui.com/products/#edgemax) - Lots of do-it-yourself
+* [Ubiquiti Unifi](https://www.ui.com/products/#unifi) - Managed router/wifi system, managed with a controller web app
+
 
 # Other useful links
 
