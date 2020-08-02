@@ -37,6 +37,20 @@
 * [Ubiquiti EdgeRouter](https://www.ui.com/products/#edgemax) - Lots of do-it-yourself
 * [Ubiquiti Unifi](https://www.ui.com/products/#unifi) - Managed router/wifi system, managed with a controller web app
 
+# Backups
+
+## Software
+
+* [BorgBackup](https://borgbackup.readthedocs.io/en/stable/) - Encrypted block-level backups (so multiple copies don't cost multiple times the disk space remotely)
+* [Backblaze](https://backblaze.com/)
+
+## Backup services and cloud storage
+
+* [Backblaze](https://backblaze.com/)
+* [Hetzner Storage Box](https://www.hetzner.com/storage/storage-box) - Supports rsync, borg backups, and if you want, direct Samba access over the internet. Hosted in Europe.
+* [Amazon S3 Glacier](https://aws.amazon.com/glacier/pricing/)
+* [Azure Block blob](https://azure.microsoft.com/en-us/pricing/details/storage/blobs/) - Blob storage, "Archive" tier
+* [Google Cloud Storage](https://cloud.google.com/storage/pricing) - Look for "Coldline" and "Archive" storage tiers
 
 # Other useful links
 
