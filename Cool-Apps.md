@@ -6,9 +6,9 @@
 - [GitBook](https://www.gitbook.com/) [Cross platform/Web]
 - [Marked 2](https://marked2app.com/) [macOS]  
 *Markdown Viewer*
-- [Typora](https://typora.io/) [macOS]
+- [Typora](https://typora.io/) [macOS]  
 *Markdown editor*
-- [CotEditor](https://coteditor.com/) [macOS]
+- [CotEditor](https://coteditor.com/) [macOS]  
 *TextEdit alternative*
 
 # System Tools
@@ -27,7 +27,8 @@
 
 ## Lights
 
-- [OpenRGB](https://gitlab.com/CalcProgrammer1/OpenRGB) *~turn off~Control the colors of your gaming PC lights from Linux*
+- [OpenRGB](https://gitlab.com/CalcProgrammer1/OpenRGB)  
+*~turn off~Control the colors of your gaming PC lights from Linux*
 
 ## KVM/Multisystem Control
 - [Mouse Without Borders](http://aka.ms/mm) [Windows]  
@@ -36,9 +37,9 @@
 - [Synergy](https://symless.com/synergy) [Windows/macOS/Linux]
 
 ## Statusbar/Tray
-- [Next Meeting](https://apps.apple.com/us/app/next-meeting/id1017470484) [macOS]
+- [Next Meeting](https://apps.apple.com/us/app/next-meeting/id1017470484) [macOS]  
 *Calendar statusbar app.*
-- [BitBar](https://getbitbar.com) [macOS]
+- [BitBar](https://getbitbar.com) [macOS]  
 *Scripts/plugins that output to the menubar*
 
 ## Scripting/Automation
@@ -62,8 +63,10 @@
 ## All of the above
 - [Power Toys](https://github.com/microsoft/PowerToys)  
 *The new Windows 10 ones of course* 😃
-- [Alfred](https://www.alfredapp.com) [macOS]
+- [Alfred](https://www.alfredapp.com) [macOS]  
 *Launch, search, and automate*
+- [gsudo](https://github.com/gerardog/gsudo) [Windows]  
+*sudo for Windows command-line*
   
 ## File Management
 - [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) [Windows]  
