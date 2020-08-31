@@ -27,3 +27,5 @@
 - Cable grabbers - Bluelounge CableDrop
   - [Amazon US](https://www.amazon.com/Bluelounge-CableDrop-Black-Management-System/dp/B004K2WZS4)
 - Nano bubble  grip surface
+  - [Single Sided Amazon US](https://amzn.to/3khntLn)
+  - [Double Sided Amazon US](https://amzn.to/2PxGwDg)
