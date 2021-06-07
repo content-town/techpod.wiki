@@ -75,3 +75,33 @@
 # Just Cool Apps
 - Seek by iNaturalist [[iOS](https://apps.apple.com/nl/app/seek-by-inaturalist/id1353224144)/[Android](https://play.google.com/store/apps/details?id=org.inaturalist.seek)]  
 *Identify plants and animals around you; "Pokemon Go for real nature"*
+
+# VR Games
+
+Non-extensive list of VR games you might want to try if you get a headset
+
+* Alien Isolation
+* Superhot
+* Gadgeteer
+* Outer Wilds
+* Google Earth VR
+* Anne Frank VR House
+* Until You Fall
+* Beat Saber
+* Pistol Whip
+* Half Life: Alyx
+* A Chair in a Room: Greenwater
+* Minecraft (via Vivecraft)
+* Thumper
+* I Expect You to Die
+* The Walking Dead: Saints & Sinners
+* Pavlov VR
+* Pixel Ripped 1995
+* Racket: Nx
+* Titans of Space Plus
+* YouTube VR (for VR 180 videos)
+* Asgard's Wrath
+* Lone Echo
+* Phasmophobia
+* Moss
+* Population: One
