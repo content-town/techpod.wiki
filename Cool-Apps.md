@@ -78,7 +78,7 @@
 
 # VR Games
 
-Non-extensive list of VR games you might want to try if you get a headset
+Non-extensive list of VR games you might want to try if you get a headset (make sure to verify compatibility of each title with your particular headset before purchasing!)
 
 - A Chair in a Room: Greenwater - 
 *[[Steam](https://store.steampowered.com/app/427760/A_Chair_in_a_Room__Greenwater/)]*
