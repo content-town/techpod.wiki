@@ -80,45 +80,45 @@
 
 Non-extensive list of VR games you might want to try if you get a headset
 
-- A Chair in a Room: Greenwater  
+- A Chair in a Room: Greenwater - 
 *[[Steam](https://store.steampowered.com/app/427760/A_Chair_in_a_Room__Greenwater/)]*
-- Alien Isolation  
+- Alien Isolation - 
 *[[GitHub](https://github.com/Nibre/MotherVR)]*
-- Anne Frank VR House  
+- Anne Frank VR House - 
 *[[Oculus Store](https://www.oculus.com/experiences/go/1596151970428159)}*
-- Asgard's Wrath  
+- Asgard's Wrath -
 *[[Oculus Store](https://www.oculus.com/experiences/rift/1180401875303371)]*
-- Beat Saber  
-*[Steam (PCVR version)](https://store.steampowered.com/app/620980/Beat_Saber/) / [Oculus Store (Standalone version)](https://www.oculus.com/experiences/quest/2448060205267927)*
-- Gadgeteer  
+- Beat Saber -
+*[[Steam (PCVR version)](https://store.steampowered.com/app/620980/Beat_Saber/) / [Oculus Store (Standalone version)](https://www.oculus.com/experiences/quest/2448060205267927)]*
+- Gadgeteer -
 *[[Steam](https://store.steampowered.com/app/746560/Gadgeteer/)]*
-- Google Earth VR  
+- Google Earth VR -
 *[Steam](https://store.steampowered.com/app/348250/Google_Earth_VR/) / [Oculus Store](https://www.oculus.com/experiences/rift/1513995308673845)*
-- Half Life: Alyx  
+- Half Life: Alyx -
 *[[Steam](https://store.steampowered.com/app/546560/HalfLife_Alyx/)]*
-- I Expect You to Die  
+- I Expect You to Die -
 *[[Steam](https://store.steampowered.com/app/587430/I_Expect_You_To_Die/)]*
-- Lone Echo  
+- Lone Echo -
 *[[Oculus Store](https://www.oculus.com/experiences/rift/1368187813209608)]*
-- Minecraft (via Vivecraft)  
+- Minecraft (via Vivecraft) -
 *[[Official Mod Website](http://www.vivecraft.org)]*
-- Moss  
+- Moss -
 *[[Steam](https://store.steampowered.com/app/846470/Moss/)]*
-- Outer Wilds  
+- Outer Wilds -
 *[[GitHub](https://github.com/Raicuparta/nomai-vr)]*
-- Pavlov VR  
+- Pavlov VR -
 *[[Steam](https://store.steampowered.com/app/555160/Pavlov_VR/)]*
-- Phasmophobia  
+- Phasmophobia -
 *[[Steam](https://store.steampowered.com/app/739630/Phasmophobia/)]*
-- Pistol Whip  
+- Pistol Whip -
 *[[Steam](https://store.steampowered.com/app/1079800/Pistol_Whip/)]*
-- Pixel Ripped 1995  
+- Pixel Ripped 1995 -
 *[Steam](https://store.steampowered.com/app/1178140/Pixel_Ripped_1995/)]*
-- Population: One
-- Racket: Nx
-- Superhot
-- The Walking Dead: Saints & Sinners
-- Thumper
-- Titans of Space Plus
-- Until You Fall
-- YouTube VR (for VR 180 videos)
+- Population: One - *[[Steam](https://store.steampowered.com/app/691260/POPULATION_ONE/)]*
+- Racket: Nx - *[[Steam](https://store.steampowered.com/app/428080/Racket_Nx/) / [Oculus Store](https://www.oculus.com/experiences/quest/2255408847836468)]*
+- Superhot VR - *[[Steam](https://store.steampowered.com/app/617830/SUPERHOT_VR/)]*
+- The Walking Dead: Saints & Sinners - *[[Steam](https://store.steampowered.com/app/916840/The_Walking_Dead_Saints__Sinners/)]*
+- Thumper - *[[Steam](https://store.steampowered.com/app/356400/Thumper/) / [Oculus Store](https://www.oculus.com/experiences/rift/1264016100304079) / [PS Store](https://store.playstation.com/en-us/product/UP1613-CUSA03559_00-THUMPERPS4FULL00)]*
+- Titans of Space Plus - *[[Steam](https://store.steampowered.com/app/468820/Titans_of_Space_PLUS/) / [Oculus Store (Quest)](https://www.oculus.com/experiences/quest/2359857214088490)]*
+- Until You Fall - *[[Steam](https://store.steampowered.com/app/858260/Until_You_Fall/) / [Oculus Store](https://www.oculus.com/experiences/quest/2567459230020142/?locale=en_US)]*
+- YouTube VR (for VR 180 videos) - *[[YouTube](https://vr.youtube.com/) / [Oculus Store](https://www.oculus.com/experiences/quest/2002317119880945/?locale=en_US)]*
