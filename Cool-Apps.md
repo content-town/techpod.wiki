@@ -89,7 +89,7 @@ Non-extensive list of VR games you might want to try if you get a headset (make 
 - Asgard's Wrath -
 *[[Oculus Store](https://www.oculus.com/experiences/rift/1180401875303371)]*
 - Beat Saber -
-*[[Steam (PCVR version)](https://store.steampowered.com/app/620980/Beat_Saber/) / [Oculus Store (Standalone version)](https://www.oculus.com/experiences/quest/2448060205267927)]*
+*[[Steam](https://store.steampowered.com/app/620980/Beat_Saber/) / [Oculus Store](https://www.oculus.com/experiences/quest/2448060205267927)]*
 - Gadgeteer -
 *[[Steam](https://store.steampowered.com/app/746560/Gadgeteer/)]*
 - Google Earth VR -
