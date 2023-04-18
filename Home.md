@@ -1,5 +1,6 @@
 Welcome to the techpod wiki!
 
+If you would to be able to contribute to the wiki, ping `XAMPPRocky` on the techpod discord, and you'll be granted access as soon as possible.
 
 [Brad & Will Made a Tech Pod](https://techpod.content.town/)
 
